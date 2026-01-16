@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyuOriflame | Brand Partner Resmi Kendari</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --oriflame-pink: #e0004d;
+            --rose-gold: #e5b1b1;
+            --soft-pink: #fff0f3;
+            --deep-black: #1a1a1a;
+            --luxury-gold: #c5a059;
+        }
+
+        body { font-family: 'Montserrat', sans-serif; background-color: #ffffff; color: #333; overflow-x: hidden; }
+        h1, h2, h3, .brand-font { font-family: 'Playfair Display', serif; }
+
+        /* Modern Navbar */
+        .navbar { transition: 0.4s; padding: 20px 0; background: transparent; }
+        .navbar.scrolled { 
+            background: rgba(255, 255, 255, 0.95); 
+            backdrop-filter: blur(10px); 
+            padding: 12px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        .navbar-brand { color: var(--oriflame-pink) !important; font-weight: 800; letter-spacing: 2px; }
+
+        /* Hero Section */
+        .hero-beauty {
+            height: 100vh;
+            background: linear-gradient(rgba(255, 240, 243, 0.7), rgba(255, 240, 243, 0.7)), 
+                        url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; text-align: center;
+        }
+
+        /* Glass Card */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        /* Product Gallery */
+        .product-item {
+            position: relative; overflow: hidden; border-radius: 20px;
+            cursor: pointer; margin-bottom: 20px;
+        }
+        .product-item img {
+            width: 100%; height: 350px; object-fit: cover; transition: 0.5s;
+        }
+        .product-item:hover img { transform: scale(1.1); }
+        .product-overlay {
+            position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(224, 0, 77, 0.4);
+            display: flex; align-items: center; justify-content: center;
+            opacity: 0; transition: 0.5s;
+        }
+        .product-item:hover .product-overlay { opacity: 1; }
+
+        /* Buttons */
+        .btn-luxury {
+            background: var(--oriflame-pink); color: white;
+            padding: 15px 40px; border-radius: 50px; border: none;
+            font-weight: 700; transition: 0.3s; box-shadow: 0 10px 20px rgba(224, 0, 77, 0.2);
+        }
+        .btn-luxury:hover { background: var(--deep-black); transform: translateY(-3px); color: white; }
+
+        /* Floating Animation */
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-anim { animation: floating 4s ease-in-out infinite; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="#">AYU<span style="color:var(--deep-black)">ORIFLAME KENDARI</span></a>
+            <div class="ms-auto d-none d-lg-block">
+                <a href="#contact" class="btn btn-luxury btn-sm">Join Reseller</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-beauty">
+        <div class="container" data-aos="zoom-in">
+            <h5 class="text-uppercase fw-bold mb-3" style="letter-spacing: 5px; color: var(--oriflame-pink);">Your Beauty Partner</h5>
+            <h1 class="display-2 fw-bold mb-4">Pancarkan Kecantikan <br><span id="typed" style="color: var(--luxury-gold);"></span></h1>
+            <p class="lead mb-5 px-lg-5">Menyediakan produk kecantikan Swedia berkualitas tinggi. <br>Bukan sekadar kosmetik, tapi sebuah gaya hidup premium di Kendari.</p>
+            <a href="#products" class="btn btn-luxury btn-lg">Lihat Katalog Produk</a>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfac4033c8?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-5 shadow-lg float-anim" alt="Ayu Profil">
+                </div>
+                <div class="col-lg-7 ps-lg-5 mt-5 mt-lg-0" data-aos="fade-left">
+                    <h6 class="text-danger fw-bold">TENTANG KAMI</h6>
+                    <h2 class="display-5 fw-bold mb-4">Beauty Consultant Kendari</h2>
+                    <p class="fs-5 text-muted">Halo! Saya Ayu, Brand Partner resmi Oriflame di Sulawesi Tenggara. Kami melayani konsultasi kecantikan, pemesanan produk, hingga pendaftaran member baru.</p>
+                    <div class="mt-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-map-marker-alt text-danger me-3 fs-4"></i>
+                            <span class="fw-bold">Jl. Lepo-Lepo Baruga, Kota Kendari, Sulawesi Tenggara</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-whatsapp text-success me-3 fs-4"></i>
+                            <span class="fw-bold">+62 858-2420-7055</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-5" style="background-color: var(--soft-pink);">
+        <div class="container py-5 text-center">
+            <h2 class="display-5 fw-bold mb-5">Koleksi Favorit</h2>
+            <div class="row g-4 text-white">
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="product-item">
+                        <img src="https://images.unsplash.com/photo-1627384113743-6bd5a479fffd?auto=format&fit=crop&w=600&q=80" alt="Skincare">
+                        <div class="product-overlay"><h3>Skincare Premium</h3></div>
+                    </div>
+                    <h5 class="text-dark fw-bold mt-2">NovAge+ Seris</h5>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-item">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80" alt="Parfum">
+                        <div class="product-overlay"><h3>Wewangian Mewah</h3></div>
+                    </div>
+                    <h5 class="text-dark fw-bold mt-2">Giordani Gold Parfum</h5>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-item">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" alt="MakeUp">
+                        <div class="product-overlay"><h3>Make Up Eksklusif</h3></div>
+                    </div>
+                    <h5 class="text-dark fw-bold mt-2">The ONE Foundation</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="glass-card text-center" data-aos="zoom-in">
+                <h2 class="fw-bold mb-4">Ingin Konsultasi Gratis?</h2>
+                <p class="mb-5 px-lg-5">Dapatkan rekomendasi produk yang paling cocok untuk jenis kulit Anda atau tanya seputar pendaftaran member Oriflame Kendari.</p>
+                <form action="#" class="row g-3 justify-content-center">
+                    <div class="col-md-8">
+                        <textarea class="form-control rounded-4 p-3 border-0 shadow-sm" rows="3" placeholder="Tulis pesan Anda di sini (Contoh: Saya ingin konsultasi NovAge)"></textarea>
+                    </div>
+                    <div class="col-12 mt-4">
+                        <a href="https://wa.me/6285824207055" class="btn btn-luxury btn-lg">Kirim via WhatsApp <i class="fab fa-whatsapp ms-2"></i></a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center border-top">
+        <p class="mb-0 text-muted">© 2026 AyuOriflame Kendari. Independent Brand Partner Oriflame.</p>
+        <small>Jl. Lepo-Lepo Baruga, Kota Kendari, Sulawesi Tenggara</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        
+        window.onscroll = function() {
+            const nav = document.querySelector('.navbar');
+            if (window.scrollY > 50) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        };
+
+        new Typed('#typed', {
+            strings: ['Alami.', 'Sekarang.', 'Mesh.', 'Dari Swedia.'],
+            typeSpeed: 80, backSpeed: 50, loop: true
+        });
+    </script>
+</body>
+</html>
